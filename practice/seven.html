@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    let grn = +prompt("Введите сумму в гривнах: ")
+    let currency = prompt("Во что перевести usd/euro ")
+    switch (currency) {
+      case "usd": alert("Result: " + (grn / 40) + "usd")
+        break
+      case "euro": alert("Result: " + (grn / 48.48) + "euro")
+        break
+    }
+  </script>
+</body>
+
+</html>
